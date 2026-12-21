@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Learn With Prasad Academy: automation, AI and web">
+  <rect width="1200" height="300" rx="16" fill="#10233F"/>
+  <g fill="none" stroke="#5B8DEF" stroke-width="3">
+    <path d="M850 150 H890 C925 150 915 75 950 75 H980"/>
+    <path d="M850 150 H980"/>
+    <path d="M850 150 H890 C925 150 915 225 950 225 H980"/>
+  </g>
+  <g fill="#1B3A66" stroke="#5B8DEF" stroke-width="3">
+    <rect x="790" y="120" width="60" height="60" rx="12"/>
+    <rect x="980" y="50" width="140" height="50" rx="12"/>
+    <rect x="980" y="125" width="140" height="50" rx="12"/>
+    <rect x="980" y="200" width="140" height="50" rx="12"/>
+  </g>
+  <path d="M812 134 L838 150 L812 166 Z" fill="#FFC857"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#FFFFFF">
+    <g font-size="20" font-weight="600" text-anchor="middle">
+      <text x="1050" y="82">Automation</text>
+      <text x="1050" y="157">AI</text>
+      <text x="1050" y="232">Web</text>
+    </g>
+    <text x="70" y="130" font-size="58" font-weight="700">Learn With Prasad</text>
+    <text x="70" y="192" font-size="58" font-weight="700" fill="#FFC857">Academy</text>
+    <text x="70" y="240" font-size="24" fill="#C9D8F0">Automation, AI and websites for business</text>
+  </g>
+</svg>
